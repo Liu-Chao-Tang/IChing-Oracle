@@ -66,8 +66,14 @@ def inject_custom_css() -> None:
             background-color: #0E1117;
             color: #EAE4D3;
         }
-        .block-container {
-            padding-top: 1.2rem;
+        /* 確保頂部工具列為深色半透明，且主內容預留足夠上邊距不被遮蔽 */
+        header[data-testid="stHeader"] {
+            background-color: rgba(14, 17, 23, 0.85) !important;
+            backdrop-filter: blur(6px);
+        }
+        .block-container,
+        [data-testid="stMainBlockContainer"] {
+            padding-top: 4.5rem !important;
             padding-bottom: 2.5rem;
             max-width: 760px;
         }
@@ -78,28 +84,61 @@ def inject_custom_css() -> None:
             background: linear-gradient(180deg, #171A21 0%, #101318 100%);
             padding: 14px 12px 12px 12px;
             text-align: center;
+            margin-top: 0.25rem;
             margin-bottom: 14px;
             box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
         }
         .iching-bagua {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 4px 10px;
             color: #C88D32;
-            font-size: 0.92rem;
-            letter-spacing: 0.08em;
-            margin-bottom: 6px;
+            font-size: 0.9rem;
+            letter-spacing: 0.05em;
+            margin-bottom: 8px;
             font-weight: 600;
-            word-spacing: 0.25em;
+            line-height: 1.4;
+        }
+        .iching-bagua span {
+            white-space: nowrap;
+            display: inline-block;
         }
         .iching-title {
             color: #E6B85C;
-            font-size: 1.55rem;
+            font-size: clamp(1.2rem, 5.2vw, 1.55rem);
             font-weight: 700;
-            letter-spacing: 0.28em;
+            letter-spacing: 0.24em;
             margin: 2px 0 6px 0;
+            white-space: nowrap;
         }
         .iching-quote {
             color: #5EC29E;
             font-size: 0.88rem;
+            line-height: 1.45;
             margin: 0;
+        }
+        @media (max-width: 600px) {
+            .block-container,
+            [data-testid="stMainBlockContainer"] {
+                padding-top: 4.2rem !important;
+                padding-left: 0.85rem !important;
+                padding-right: 0.85rem !important;
+            }
+            .iching-banner {
+                padding: 12px 10px 10px 10px;
+            }
+            .iching-bagua {
+                font-size: 0.8rem;
+                gap: 4px 7px;
+            }
+            .iching-title {
+                letter-spacing: 0.16em;
+            }
+            .iching-quote {
+                font-size: 0.8rem;
+            }
         }
         /* 區塊標題 */
         .sec-title {
@@ -209,7 +248,9 @@ def render_banner() -> None:
     st.markdown(
         """
         <div class="iching-banner">
-            <div class="iching-bagua">☰乾 &nbsp; ☱兌 &nbsp; ☲離 &nbsp; ☳震 &nbsp; ☯ &nbsp; ☴巽 &nbsp; ☵坎 &nbsp; ☶艮 &nbsp; ☷坤</div>
+            <div class="iching-bagua">
+                <span>☰乾</span><span>☱兌</span><span>☲離</span><span>☳震</span><span>☯</span><span>☴巽</span><span>☵坎</span><span>☶艮</span><span>☷坤</span>
+            </div>
             <div class="iching-title">易 經 占 卜 研 讀 儀</div>
             <p class="iching-quote">「無思也，無為也，寂然不動，感而遂通天下之故。」</p>
         </div>
@@ -890,12 +931,11 @@ def page_guide() -> None:
 
     with st.expander("基礎篇（一）：八卦卦象、卦名與象徵（含注音與口訣）", expanded=True):
         render_card(
-            "八卦取象口訣（朱熹《八卦取象歌》）",
-            "乾三連（ㄑㄧㄢˊ），坤六斷（ㄎㄨㄣ）；震仰盂（ㄓㄣˋ），艮覆碗（ㄍㄣˋ）；"
-            "離中虛（ㄌㄧˊ），坎中滿（ㄎㄢˇ）；兌上缺（ㄉㄨㄟˋ），巽下斷（ㄒㄩㄣˋ）。",
+            "八卦取象口訣",
+            "乾三連（ㄑㄧㄢˊ），坤六斷（ㄎㄨㄣ）；震仰盂（ㄓㄣˋ），艮覆碗（ㄍㄣˋ）；離中虛（ㄌㄧˊ），坎中滿（ㄎㄢˇ）；兌上缺（ㄉㄨㄟˋ），巽下斷（ㄒㄩㄣˋ）。",
             "jade",
         )
-        bagua_list = [
+        bagua_items = [
             ("☰ 乾（ㄑㄧㄢˊ）", "象徵「天」｜五行：金｜人倫：父。純陽剛健，代表開創、主導與剛毅不息。"),
             ("☱ 兌（ㄉㄨㄟˋ）", "象徵「澤」｜五行：金｜人倫：少女。上缺開口，代表喜悅、溝通與口舌表達。"),
             ("☲ 離（ㄌㄧˊ）", "象徵「火」｜五行：火｜人倫：中女。中虛外明，代表光明、美麗與依附文明。"),
@@ -905,52 +945,47 @@ def page_guide() -> None:
             ("☶ 艮（ㄍㄣˋ）", "象徵「山」｜五行：土｜人倫：少男。一陽止於上，代表靜止、界線與沉穩守成。"),
             ("☷ 坤（ㄎㄨㄣ）", "象徵「地」｜五行：土｜人倫：母。純陰柔順，代表承載、包容與厚德滋養。"),
         ]
-        for lbl, desc in bagua_list:
+        for lbl, desc in bagua_items:
             render_card(lbl, desc, "gold")
 
     with st.expander("基礎篇（二）：金錢卦三枚正反（少陰、少陽、老陰、老陽）"):
         render_card(
             "起卦約定與投擲方式",
-            "準備三枚相同硬幣，先約定哪一面為「陽」（常見為有字／幣值面）、哪一面為「陰」（圖案面）。"
-            "雙手捧幣默念所問之事，由下往上連擲 6 次（第 1 擲為初爻，第 6 擲為上爻）。",
+            "準備三枚相同硬幣，先約定哪一面為「陽」（常見為有字／幣值面）、哪一面為「陰」（圖案面）。雙手捧幣默念所問之事，由下往上連擲 6 次（第 1 擲為初爻，第 6 擲為上爻）。",
             "jade",
         )
-        coin_rules = [
-            ("少陽（數值 7｜記號 —｜機率 3/8）", "【1 個陽、2 個陰】（古稱「單」）。屬於靜爻，排變卦時維持陽爻不變。"),
-            ("少陰（數值 8｜記號 - -｜機率 3/8）", "【2 個陽、1 個陰】（古稱「拆」）。屬於靜爻，排變卦時維持陰爻不變。"),
-            ("老陽（數值 9｜記號 — ○｜機率 1/8）", "【3 個都是陽】（古稱「重」）。陽極變陰，屬於動爻，排變卦時會翻轉成陰爻。"),
-            ("老陰（數值 6｜記號 - - ×｜機率 1/8）", "【3 個都是陰】（古稱「交」）。陰極變陽，屬於動爻，排變卦時會翻轉成陽爻。"),
+        coin_items = [
+            ("少陽（數值 7｜記號 —｜機率 3/8）", "【1 個陽、2 個陰】（古稱「單」）。屬於靜爻，排變卦時維持陽爻不變。", "gold"),
+            ("少陰（數值 8｜記號 - -｜機率 3/8）", "【2 個陽、1 個陰】（古稱「拆」）。屬於靜爻，排變卦時維持陰爻不變。", "gold"),
+            ("老陽（數值 9｜記號 — ○｜機率 1/8）", "【3 個都是陽】（古稱「重」）。陽極變陰，屬於動爻，排變卦時會翻轉成陰爻。", "crimson"),
+            ("老陰（數值 6｜記號 - - ×｜機率 1/8）", "【3 個都是陰】（古稱「交」）。陰極變陽，屬於動爻，排變卦時會翻轉成陽爻。", "crimson"),
         ]
-        for lbl, desc in coin_rules:
-            render_card(lbl, desc, "crimson" if "老" in lbl else "gold")
+        for lbl, desc, tone in coin_items:
+            render_card(lbl, desc, tone)
         render_card(
             "口訣速記與古法補充",
-            "「三枚相同就是老（動爻），兩同一異就是少（靜爻）；少不變、老必變。」"
-            "（註：古籍亦有一派以銅錢光面為陽、字面為陰，實務上只要起卦前選定並維持一致即可。）",
+            "「三枚相同就是老（動爻），兩同一異就是少（靜爻）；少不變、老必變。」（註：古籍亦有一派以銅錢光面為陽、字面為陰，實務上只要起卦前選定並維持一致即可。）",
             "jade",
         )
 
     with st.expander("基礎篇（三）：六爻爻名組合安排（初二三四五上 × 九六）"):
         render_card(
-            "組合規則：爻位（位置）＋ 陰陽（九或六）",
-            "六爻由下往上數，位置依序為「初、二、三、四、五、上」；"
-            "陽爻（—）統一稱「九」，陰爻（- -）統一稱「六」。",
+            "組合規則：位置 ＋ 陰陽屬性",
+            "六爻由下往上數，位置依序為「初、二、三、四、五、上」；陽爻（—）統一稱「九」，陰爻（- -）統一稱「六」。",
             "gold",
         )
         render_card(
-            "書寫語序：頭尾順讀、中間倒讀",
-            "• 初爻與上爻「位置在前、陰陽在後」：初九、初六、上九、上六。\n"
-            "• 二至五爻「陰陽在前、位置在後」：九二、六二、九三、六三、九四、六四、九五、六五。",
+            "書寫語序（頭尾順讀、中間倒讀）",
+            "最底與最頂為「位置在前」：初九、初六、上九、上六；中間四爻為「陰陽在前」：九二、六二、九三、六三、九四、六四、九五、六五。",
             "jade",
         )
         render_card(
-            "為什麼用「九、六」，而不用「七、八」？",
-            "在揲蓍與金錢卦所得的四個數（6 老陰、7 少陽、8 少陰、9 老陽）中，七與八是不變的靜爻，只有九與六是會變動的動爻。"
-            "《周易》「以變為占」，重視事物的變化轉折，因此經文統一取「九」代表陽爻、「六」代表陰爻（並非代表該爻一定是本次的動爻）。",
+            "為何用「九、六」而不用「七、八」？",
+            "在揲蓍與金錢卦所得的四個數（6 老陰、7 少陽、8 少陰、9 老陽）中，七與八是不變的靜爻，只有九與六是會變動的動爻。《周易》「以變為占」，因此經文統一取「九」代表陽爻、「六」代表陰爻（並非代表該爻一定是本次的動爻）。",
             "gold",
         )
 
-    with st.expander("一、本卦、互卦、之卦（變卦）與錯綜卦定位", expanded=False):
+    with st.expander("一、本卦、互卦、之卦（變卦）與錯綜卦定位"):
         render_card("本卦（現況）", "代表問事當下的起始狀態、眼前處境與根本架構，在古占法亦稱為「貞」。", "gold")
         render_card("互卦（過程）", "取本卦二三四爻為下卦、三四五爻為上卦，象徵事情發展中段、隱而不顯的內部牽動與潛在變數。", "gold")
         render_card("之卦（變卦／趨勢）", "本卦動爻陰陽轉化後形成的新卦，代表事態演變的最終走向、結果或環境轉折，在古占法亦稱為「悔」。", "jade")
