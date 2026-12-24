@@ -67,20 +67,13 @@ def inject_custom_css() -> None:
             color: #EAE4D3;
         }
         header[data-testid="stHeader"] {
-            background: rgba(14, 17, 23, 0.88);
+            background: rgba(14, 17, 23, 0.85);
             backdrop-filter: blur(6px);
         }
         .block-container {
             padding-top: 4.0rem;
             padding-bottom: 2.5rem;
             max-width: 760px;
-        }
-        @media (max-width: 640px) {
-            .block-container {
-                padding-top: 3.8rem;
-                padding-left: 0.9rem;
-                padding-right: 0.9rem;
-            }
         }
         /* 標題橫幅 */
         .iching-banner {
@@ -93,24 +86,47 @@ def inject_custom_css() -> None:
             box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
         }
         .iching-bagua {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 2px 10px;
             color: #C88D32;
-            font-size: 0.92rem;
-            letter-spacing: 0.08em;
+            font-size: clamp(0.72rem, 2.9vw, 0.92rem);
+            letter-spacing: 0.04em;
             margin-bottom: 6px;
             font-weight: 600;
-            word-spacing: 0.25em;
+        }
+        .iching-bagua span {
+            white-space: nowrap;
         }
         .iching-title {
             color: #E6B85C;
-            font-size: 1.55rem;
+            font-size: clamp(1.18rem, 5.2vw, 1.55rem);
             font-weight: 700;
-            letter-spacing: 0.28em;
+            letter-spacing: clamp(0.12em, 1.8vw, 0.28em);
+            padding-left: clamp(0.12em, 1.8vw, 0.28em);
+            white-space: nowrap;
             margin: 2px 0 6px 0;
         }
         .iching-quote {
             color: #5EC29E;
-            font-size: 0.88rem;
+            font-size: clamp(0.78rem, 3.3vw, 0.88rem);
+            line-height: 1.5;
             margin: 0;
+        }
+        @media (max-width: 600px) {
+            .block-container {
+                padding-top: 3.8rem;
+                padding-left: 0.85rem;
+                padding-right: 0.85rem;
+            }
+            .iching-banner {
+                padding: 12px 8px 10px 8px;
+            }
+            .iching-bagua {
+                gap: 2px 6px;
+            }
         }
         /* 區塊標題 */
         .sec-title {
@@ -220,8 +236,8 @@ def render_banner() -> None:
     st.markdown(
         """
         <div class="iching-banner">
-            <div class="iching-bagua">☰乾 &nbsp; ☱兌 &nbsp; ☲離 &nbsp; ☳震 &nbsp; ☯ &nbsp; ☴巽 &nbsp; ☵坎 &nbsp; ☶艮 &nbsp; ☷坤</div>
-            <div class="iching-title">易 經 占 卜 研 讀 儀</div>
+            <div class="iching-bagua"><span>☰乾</span><span>☱兌</span><span>☲離</span><span>☳震</span><span>☯</span><span>☴巽</span><span>☵坎</span><span>☶艮</span><span>☷坤</span></div>
+            <div class="iching-title">易經占卜研讀儀</div>
             <p class="iching-quote">「無思也，無為也，寂然不動，感而遂通天下之故。」</p>
         </div>
         """,
@@ -662,11 +678,9 @@ def page_study(dm: DataManager, engine: DivinationEngine) -> None:
                 preview = item.get("preview", "")
                 if len(preview) > 32:
                     preview = preview[:32] + "…"
-                order = item.get("order", 999)
-                order_str = f"#{order:02d}" if isinstance(order, int) else f"#{order}"
                 label = (
-                    f"{order_str} {item.get('name', '未知卦')} {item.get('symbol', '')} ｜ "
-                    f"全卦 {item.get('general_count', 0)} 則・爻位 {item.get('line_count', 0)} 則"
+                    f"#{item['order']:02d} {item['name']} {item['symbol']} ｜ "
+                    f"全卦 {item['general_count']} 則・爻位 {item['line_count']} 則"
                 )
                 if st.button(f"{label}\n摘要：{preview}", key=f"ann_{item['binary']}"):
                     st.session_state.study_binary = item["binary"]
