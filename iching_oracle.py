@@ -1407,7 +1407,67 @@ class OracleApp:
     # 流程 5：觀象斷卦指引
     # ------------------------------------------------------------------
     def _print_guide_section(self, sec_id: str) -> None:
-        if sec_id == "1":
+        if sec_id == "A":
+            self.ve.print_section_header("基礎篇（一）：八卦卦象、卦名與象徵（含注音與口訣）")
+            self.ve.print_wrapped(
+                "八卦取象口訣",
+                "乾三連（ㄑㄧㄢˊ），坤六斷（ㄎㄨㄣ）；震仰盂（ㄓㄣˋ），艮覆碗（ㄍㄣˋ）；"
+                "離中虛（ㄌㄧˊ），坎中滿（ㄎㄢˇ）；兌上缺（ㄉㄨㄟˋ），巽下斷（ㄒㄩㄣˋ）。",
+                self.ve.JADE,
+            )
+            bagua_list = [
+                ("☰ 乾（ㄑㄧㄢˊ）", "象徵「天」｜五行：金｜人倫：父。純陽剛健，代表開創、主導與剛毅不息。"),
+                ("☱ 兌（ㄉㄨㄟˋ）", "象徵「澤」｜五行：金｜人倫：少女。上缺開口，代表喜悅、溝通與口舌表達。"),
+                ("☲ 離（ㄌㄧˊ）", "象徵「火」｜五行：火｜人倫：中女。中虛外明，代表光明、美麗與依附文明。"),
+                ("☳ 震（ㄓㄣˋ）", "象徵「雷」｜五行：木｜人倫：長男。一陽動於下，代表震動、啟發與果斷行動。"),
+                ("☴ 巽（ㄒㄩㄣˋ）", "象徵「風」｜五行：木｜人倫：長女。一陰伏於下，代表謙順、滲透與無孔不入。"),
+                ("☵ 坎（ㄎㄢˇ）", "象徵「水」｜五行：水｜人倫：中男。中滿險陷，代表流動、險難與深沉智慧。"),
+                ("☶ 艮（ㄍㄣˋ）", "象徵「山」｜五行：土｜人倫：少男。一陽止於上，代表靜止、界線與沉穩守成。"),
+                ("☷ 坤（ㄎㄨㄣ）", "象徵「地」｜五行：土｜人倫：母。純陰柔順，代表承載、包容與厚德滋養。"),
+            ]
+            for lbl, desc in bagua_list:
+                self.ve.print_wrapped(lbl, desc, self.ve.GOLD)
+        elif sec_id == "B":
+            self.ve.print_section_header("基礎篇（二）：金錢卦三枚正反（少陰、少陽、老陰、老陽）")
+            self.ve.print_wrapped(
+                "起卦約定與投擲方式",
+                "準備三枚相同硬幣，先約定哪一面為「陽」（常見為有字／幣值面）、哪一面為「陰」（圖案面）。"
+                "雙手捧幣默念所問之事，由下往上連擲 6 次（第 1 擲為初爻，第 6 擲為上爻）。",
+                self.ve.JADE,
+            )
+            coin_rules = [
+                ("少陽（數值 7｜記號 —｜機率 3/8）", "【1 個陽、2 個陰】（古稱「單」）。屬於靜爻，排變卦時維持陽爻不變。", self.ve.GOLD),
+                ("少陰（數值 8｜記號 - -｜機率 3/8）", "【2 個陽、1 個陰】（古稱「拆」）。屬於靜爻，排變卦時維持陰爻不變。", self.ve.GOLD),
+                ("老陽（數值 9｜記號 — ○｜機率 1/8）", "【3 個都是陽】（古稱「重」）。陽極變陰，屬於動爻，排變卦時會翻轉成陰爻。", self.ve.CRIMSON),
+                ("老陰（數值 6｜記號 - - ×｜機率 1/8）", "【3 個都是陰】（古稱「交」）。陰極變陽，屬於動爻，排變卦時會翻轉成陽爻。", self.ve.CRIMSON),
+            ]
+            for lbl, desc, col in coin_rules:
+                self.ve.print_wrapped(lbl, desc, col)
+            self.ve.print_wrapped(
+                "口訣速記與古法補充",
+                "「三枚相同就是老（動爻），兩同一異就是少（靜爻）；少不變、老必變。」"
+                "（註：古籍亦有一派以銅錢光面為陽、字面為陰，實務上只要起卦前選定並維持一致即可。）",
+                self.ve.JADE,
+            )
+        elif sec_id == "C":
+            self.ve.print_section_header("基礎篇（三）：六爻爻名組合安排（初二三四五上 × 九六）")
+            self.ve.print_wrapped(
+                "組合規則",
+                "六爻由下往上數，位置依序為「初、二、三、四、五、上」；陽爻（—）統一稱「九」，陰爻（- -）統一稱「六」。",
+                self.ve.GOLD,
+            )
+            self.ve.print_wrapped(
+                "書寫語序",
+                "頭尾順讀（位置在前）：初九、初六、上九、上六；中間倒讀（陰陽在前）：九二、六二、九三、六三、九四、六四、九五、六五。",
+                self.ve.JADE,
+            )
+            self.ve.print_wrapped(
+                "為何用九六",
+                "在揲蓍與金錢卦所得的四個數（6 老陰、7 少陽、8 少陰、9 老陽）中，七與八是不變的靜爻，只有九與六是會變動的動爻。"
+                "《周易》「以變為占」，因此經文統一取「九」代表陽爻、「六」代表陰爻（並非代表該爻一定是本次的動爻）。",
+                self.ve.GOLD,
+            )
+        elif sec_id == "1":
             self.ve.print_section_header("一、本卦、互卦、之卦（變卦）與錯綜卦定位")
             self.ve.print_wrapped("本卦（現況）", "代表問事當下的起始狀態、眼前處境與根本架構，在古占法亦稱為「貞」。", self.ve.GOLD)
             self.ve.print_wrapped("互卦（過程）", "取本卦二三四爻為下卦、三四五爻為上卦，象徵事情發展中段、隱而不顯的內部牽動與潛在變數。", self.ve.AMBER)
@@ -1457,19 +1517,22 @@ class OracleApp:
     def flow_interpretation_guide(self) -> None:
         while True:
             self.ve.print_section_header("觀象斷卦指引")
+            print(self.ve.c("  [A]", self.ve.JADE) + " 基礎篇（一）：八卦卦象、卦名與象徵（含注音與口訣）")
+            print(self.ve.c("  [B]", self.ve.JADE) + " 基礎篇（二）：金錢卦三枚正反（少陰、少陽、老陰、老陽）")
+            print(self.ve.c("  [C]", self.ve.JADE) + " 基礎篇（三）：六爻爻名組合安排（初二三四五上 × 九六）")
             print(self.ve.c("  [1]", self.ve.GOLD) + " 本卦、互卦、之卦（變卦）與錯綜卦定位")
             print(self.ve.c("  [2]", self.ve.GOLD) + " 動爻多寡判讀規則（朱熹《易學啟蒙》0～6 爻斷法表）")
             print(self.ve.c("  [3]", self.ve.GOLD) + " 內外卦（貞悔）與六爻位階含義（初爻至上爻）")
             print(self.ve.c("  [4]", self.ve.GOLD) + " 梅花易數「體用生剋」速查表")
             print(self.ve.c("  [5]", self.ve.GOLD) + " 一次瀏覽全部指引")
             print(self.ve.c("  [0]", self.ve.INK_GRAY) + " 返回主選單（或直接按 Enter）")
-            sub = input(self.ve.c("\n  請選擇查閱章節：", self.ve.JADE)).strip()
+            sub = input(self.ve.c("\n  請選擇查閱章節：", self.ve.JADE)).strip().upper()
             if sub == "" or sub == "0":
                 break
-            elif sub in ("1", "2", "3", "4"):
+            elif sub in ("A", "B", "C", "1", "2", "3", "4"):
                 self._print_guide_section(sub)
             elif sub == "5":
-                for sid in ("1", "2", "3", "4"):
+                for sid in ("A", "B", "C", "1", "2", "3", "4"):
                     self._print_guide_section(sid)
             else:
                 print(self.ve.c("  無效選項，請重新輸入。", self.ve.CRIMSON))
