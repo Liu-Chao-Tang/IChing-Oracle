@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "categories": [
+    "事業發展",
+    "投資理財",
+    "感情人際",
+    "重大決策",
+    "專案合作",
+    "學業進修",
+    "健康運勢",
+    "其他自訂"
+  ],
+  "animation": {
+    "enabled": true,
+    "speed": "normal",
+    "taiji_spins": 6,
+    "coin_flips": 5
+  },
+  "display": {
+    "use_colors": true,
+    "show_hu_gua": true,
+    "show_tuan_zhuan": true,
+    "show_da_xiang": true,
+    "box_width": 72
+  },
+  "entropy": {
+    "human_timing_mix": true
+  },
+  "paths": {
+    "iching_data": "data/iching_data.json",
+    "personal_notes": "data/iching_personal.json",
+    "history_log": "logs/divination_history.json"
+  }
+}

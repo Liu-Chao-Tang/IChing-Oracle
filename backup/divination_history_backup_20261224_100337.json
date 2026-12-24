@@ -1,0 +1,288 @@
+[
+  {
+    "timestamp": "2026-12-24 08:31:45",
+    "category": "事業發展",
+    "question": "升官",
+    "method": "實體銅錢手動輸入",
+    "extra_note": "",
+    "line_values": [
+      9,
+      8,
+      8,
+      6,
+      7,
+      7
+    ],
+    "moving_positions": [
+      1,
+      4
+    ],
+    "ben_gua": {
+      "order": 42,
+      "name": "風雷益",
+      "binary": "100011"
+    },
+    "bian_gua": {
+      "order": 12,
+      "name": "天地否",
+      "binary": "000111"
+    },
+    "hu_gua": {
+      "order": 23,
+      "name": "山地剝",
+      "binary": "000001"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-24 08:54:13",
+    "category": "投資理財",
+    "question": "股票",
+    "method": "梅花易數",
+    "extra_note": "下卦：111 % 8 = 7（☶艮）｜上卦：222 % 8 = 6（☵坎）｜動爻：999 % 6 = 3（三爻）",
+    "line_values": [
+      8,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "moving_positions": [
+      3
+    ],
+    "ben_gua": {
+      "order": 39,
+      "name": "水山蹇",
+      "binary": "001010"
+    },
+    "bian_gua": {
+      "order": 8,
+      "name": "水地比",
+      "binary": "000010"
+    },
+    "hu_gua": {
+      "order": 64,
+      "name": "火水未濟",
+      "binary": "010101"
+    },
+    "reviews": [
+      {
+        "reviewed_at": "2026-12-24 09:54",
+        "note": "好棒"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-24 08:54:56",
+    "category": "事業發展",
+    "question": "（未填寫具體問題，單純觀象）",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      9,
+      7,
+      9,
+      8,
+      8,
+      7
+    ],
+    "moving_positions": [
+      1,
+      3
+    ],
+    "ben_gua": {
+      "order": 26,
+      "name": "山天大畜",
+      "binary": "111001"
+    },
+    "bian_gua": {
+      "order": 4,
+      "name": "山水蒙",
+      "binary": "010001"
+    },
+    "hu_gua": {
+      "order": 54,
+      "name": "雷澤歸妹",
+      "binary": "110100"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-24 09:03:54",
+    "category": "感情人際",
+    "question": "同事情誼",
+    "method": "梅花易數",
+    "extra_note": "時間起卦（12月24日 巳時）➔ 下卦：36 % 8 = 4（☳震）｜上卦：42 % 8 = 2（☱兌）｜動爻：42 % 6 = 6（上爻）",
+    "line_values": [
+      7,
+      8,
+      8,
+      7,
+      7,
+      6
+    ],
+    "moving_positions": [
+      6
+    ],
+    "ben_gua": {
+      "order": 17,
+      "name": "澤雷隨",
+      "binary": "100110"
+    },
+    "bian_gua": {
+      "order": 25,
+      "name": "天雷无妄",
+      "binary": "100111"
+    },
+    "hu_gua": {
+      "order": 53,
+      "name": "風山漸",
+      "binary": "001011"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-24 09:21:30",
+    "category": "事業發展",
+    "question": "2",
+    "method": "實體銅錢手動輸入",
+    "extra_note": "",
+    "line_values": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "moving_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "ben_gua": {
+      "order": 1,
+      "name": "乾為天",
+      "binary": "111111"
+    },
+    "bian_gua": {
+      "order": 2,
+      "name": "坤為地",
+      "binary": "000000"
+    },
+    "hu_gua": {
+      "order": 1,
+      "name": "乾為天",
+      "binary": "111111"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-24 09:27:26",
+    "category": "事業發展",
+    "question": "升官機會",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      7,
+      8,
+      6,
+      8,
+      7,
+      9
+    ],
+    "moving_positions": [
+      3,
+      6
+    ],
+    "ben_gua": {
+      "order": 42,
+      "name": "風雷益",
+      "binary": "100011"
+    },
+    "bian_gua": {
+      "order": 63,
+      "name": "水火既濟",
+      "binary": "101010"
+    },
+    "hu_gua": {
+      "order": 23,
+      "name": "山地剝",
+      "binary": "000001"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-24 09:31:41",
+    "category": "投資理財",
+    "question": "登豐今天要賣嗎?",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      8,
+      8,
+      9,
+      7,
+      6,
+      8
+    ],
+    "moving_positions": [
+      3,
+      5
+    ],
+    "ben_gua": {
+      "order": 62,
+      "name": "雷山小過",
+      "binary": "001100"
+    },
+    "bian_gua": {
+      "order": 45,
+      "name": "澤地萃",
+      "binary": "000110"
+    },
+    "hu_gua": {
+      "order": 28,
+      "name": "澤風大過",
+      "binary": "011110"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-24 09:55:15",
+    "category": "投資理財",
+    "question": "我剛抽中神達, 像問您是不是有祂們的協助",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      8,
+      7,
+      8,
+      7,
+      7,
+      6
+    ],
+    "moving_positions": [
+      6
+    ],
+    "ben_gua": {
+      "order": 47,
+      "name": "澤水困",
+      "binary": "010110"
+    },
+    "bian_gua": {
+      "order": 6,
+      "name": "天水訟",
+      "binary": "010111"
+    },
+    "hu_gua": {
+      "order": 37,
+      "name": "風火家人",
+      "binary": "101011"
+    },
+    "reviews": []
+  }
+]

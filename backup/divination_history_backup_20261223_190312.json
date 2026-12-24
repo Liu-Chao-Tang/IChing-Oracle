@@ -1,0 +1,167 @@
+[
+  {
+    "timestamp": "2026-12-23 17:10:01",
+    "category": "投資",
+    "question": "能不能砸100萬進入股市",
+    "method": "實體銅錢手動輸入",
+    "extra_note": "",
+    "line_values": [
+      8,
+      8,
+      9,
+      6,
+      8,
+      8
+    ],
+    "moving_positions": [
+      3,
+      4
+    ],
+    "ben_gua": {
+      "order": 15,
+      "name": "地山謙",
+      "binary": "001000"
+    },
+    "bian_gua": {
+      "order": 16,
+      "name": "雷地豫",
+      "binary": "000100"
+    },
+    "hu_gua": {
+      "order": 40,
+      "name": "雷水解",
+      "binary": "010100"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-23 18:37:44",
+    "category": "學業進修",
+    "question": "我這一篇運量預測的論文,投稿TR PARTC是否有機會錄取",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      7,
+      7,
+      8,
+      8,
+      6,
+      8
+    ],
+    "moving_positions": [
+      5
+    ],
+    "ben_gua": {
+      "order": 19,
+      "name": "地澤臨",
+      "binary": "110000"
+    },
+    "bian_gua": {
+      "order": 60,
+      "name": "水澤節",
+      "binary": "110010"
+    },
+    "hu_gua": {
+      "order": 24,
+      "name": "地雷復",
+      "binary": "100000"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-23 18:56:14",
+    "category": "事業發展",
+    "question": "1",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      7,
+      7,
+      8,
+      8,
+      8,
+      6
+    ],
+    "moving_positions": [
+      6
+    ],
+    "ben_gua": {
+      "order": 19,
+      "name": "地澤臨",
+      "binary": "110000"
+    },
+    "bian_gua": {
+      "order": 41,
+      "name": "山澤損",
+      "binary": "110001"
+    },
+    "hu_gua": {
+      "order": 24,
+      "name": "地雷復",
+      "binary": "100000"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-23 19:00:39",
+    "category": "投資理財",
+    "question": "2",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "moving_positions": [],
+    "ben_gua": {
+      "order": 2,
+      "name": "坤為地",
+      "binary": "000000"
+    },
+    "bian_gua": null,
+    "hu_gua": {
+      "order": 2,
+      "name": "坤為地",
+      "binary": "000000"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-23 19:00:56",
+    "category": "事業發展",
+    "question": "1",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      7,
+      8,
+      7,
+      7,
+      8,
+      9
+    ],
+    "moving_positions": [
+      6
+    ],
+    "ben_gua": {
+      "order": 30,
+      "name": "離為火",
+      "binary": "101101"
+    },
+    "bian_gua": {
+      "order": 55,
+      "name": "雷火豐",
+      "binary": "101100"
+    },
+    "hu_gua": {
+      "order": 28,
+      "name": "澤風大過",
+      "binary": "011110"
+    },
+    "reviews": []
+  }
+]

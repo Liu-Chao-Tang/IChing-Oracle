@@ -1,0 +1,35 @@
+[
+  {
+    "timestamp": "2026-12-24 10:16:32",
+    "category": "事業發展",
+    "question": "好",
+    "method": "靈動金錢卦(網頁版)",
+    "line_values": [
+      6,
+      7,
+      8,
+      7,
+      7,
+      8
+    ],
+    "moving_positions": [
+      1
+    ],
+    "ben_gua": {
+      "order": 47,
+      "name": "澤水困",
+      "binary": "010110"
+    },
+    "bian_gua": {
+      "order": 58,
+      "name": "兌為澤",
+      "binary": "110110"
+    },
+    "hu_gua": {
+      "order": 37,
+      "name": "風火家人",
+      "binary": "101011"
+    },
+    "reviews": []
+  }
+]

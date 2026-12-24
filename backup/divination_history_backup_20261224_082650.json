@@ -1,0 +1,293 @@
+[
+  {
+    "timestamp": "2026-12-23 19:03:53",
+    "category": "事業發展",
+    "question": "2",
+    "method": "梅花易數",
+    "extra_note": "下卦：111 % 8 = 7（☶艮）｜上卦：245 % 8 = 5（☴巽）｜動爻：678 % 6 = 6（上爻）",
+    "line_values": [
+      8,
+      8,
+      7,
+      8,
+      7,
+      9
+    ],
+    "moving_positions": [
+      6
+    ],
+    "ben_gua": {
+      "order": 53,
+      "name": "風山漸",
+      "binary": "001011"
+    },
+    "bian_gua": {
+      "order": 39,
+      "name": "水山蹇",
+      "binary": "001010"
+    },
+    "hu_gua": {
+      "order": 64,
+      "name": "火水未濟",
+      "binary": "010101"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-23 19:04:03",
+    "category": "事業發展",
+    "question": "1",
+    "method": "梅花易數",
+    "extra_note": "時間起卦（12月23日 戌時）➔ 下卦：35 % 8 = 3（☲離）｜上卦：46 % 8 = 6（☵坎）｜動爻：46 % 6 = 4（四爻）",
+    "line_values": [
+      7,
+      8,
+      7,
+      6,
+      7,
+      8
+    ],
+    "moving_positions": [
+      4
+    ],
+    "ben_gua": {
+      "order": 63,
+      "name": "水火既濟",
+      "binary": "101010"
+    },
+    "bian_gua": {
+      "order": 49,
+      "name": "澤火革",
+      "binary": "101110"
+    },
+    "hu_gua": {
+      "order": 64,
+      "name": "火水未濟",
+      "binary": "010101"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-23 19:48:47",
+    "category": "馬力歐賽車會不會贏老婆",
+    "question": "（未填寫具體問題，單純觀象）",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "moving_positions": [],
+    "ben_gua": {
+      "order": 1,
+      "name": "乾為天",
+      "binary": "111111"
+    },
+    "bian_gua": null,
+    "hu_gua": {
+      "order": 1,
+      "name": "乾為天",
+      "binary": "111111"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-23 19:51:39",
+    "category": "遊戲",
+    "question": "馬力歐",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      6,
+      6,
+      7,
+      7,
+      6,
+      7
+    ],
+    "moving_positions": [
+      1,
+      2,
+      5
+    ],
+    "ben_gua": {
+      "order": 56,
+      "name": "火山旅",
+      "binary": "001101"
+    },
+    "bian_gua": {
+      "order": 1,
+      "name": "乾為天",
+      "binary": "111111"
+    },
+    "hu_gua": {
+      "order": 28,
+      "name": "澤風大過",
+      "binary": "011110"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-23 19:53:46",
+    "category": "投資理財",
+    "question": "（未填寫具體問題，單純觀象）",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      7,
+      8,
+      7,
+      7,
+      7,
+      7
+    ],
+    "moving_positions": [],
+    "ben_gua": {
+      "order": 13,
+      "name": "天火同人",
+      "binary": "101111"
+    },
+    "bian_gua": null,
+    "hu_gua": {
+      "order": 44,
+      "name": "天風姤",
+      "binary": "011111"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-23 19:58:52",
+    "category": "1",
+    "question": "（未填寫具體問題，單純觀象）",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      8,
+      7,
+      7,
+      8,
+      6,
+      7
+    ],
+    "moving_positions": [
+      5
+    ],
+    "ben_gua": {
+      "order": 18,
+      "name": "山風蠱",
+      "binary": "011001"
+    },
+    "bian_gua": {
+      "order": 57,
+      "name": "巽為風",
+      "binary": "011011"
+    },
+    "hu_gua": {
+      "order": 54,
+      "name": "雷澤歸妹",
+      "binary": "110100"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-24 08:14:26",
+    "category": "股票投資",
+    "question": "今天會不會抽到神達股票?",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      8,
+      7,
+      8,
+      7,
+      7,
+      8
+    ],
+    "moving_positions": [],
+    "ben_gua": {
+      "order": 47,
+      "name": "澤水困",
+      "binary": "010110"
+    },
+    "bian_gua": null,
+    "hu_gua": {
+      "order": 37,
+      "name": "風火家人",
+      "binary": "101011"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-24 08:17:04",
+    "category": "鬼神議題",
+    "question": "在我目前工作的區域.是否存有\"無形\"的?",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      8,
+      7,
+      8,
+      9,
+      8,
+      9
+    ],
+    "moving_positions": [
+      4,
+      6
+    ],
+    "ben_gua": {
+      "order": 64,
+      "name": "火水未濟",
+      "binary": "010101"
+    },
+    "bian_gua": {
+      "order": 7,
+      "name": "地水師",
+      "binary": "010000"
+    },
+    "hu_gua": {
+      "order": 63,
+      "name": "水火既濟",
+      "binary": "101010"
+    },
+    "reviews": []
+  },
+  {
+    "timestamp": "2026-12-24 08:19:50",
+    "category": "神鬼",
+    "question": "我理解了,互為尊敬,另外我擺放點心飲料,祂們是否開心",
+    "method": "靈動金錢卦（電腦真隨機）",
+    "extra_note": "",
+    "line_values": [
+      6,
+      7,
+      8,
+      8,
+      8,
+      7
+    ],
+    "moving_positions": [
+      1
+    ],
+    "ben_gua": {
+      "order": 4,
+      "name": "山水蒙",
+      "binary": "010001"
+    },
+    "bian_gua": {
+      "order": 41,
+      "name": "山澤損",
+      "binary": "110001"
+    },
+    "hu_gua": {
+      "order": 24,
+      "name": "地雷復",
+      "binary": "100000"
+    },
+    "reviews": []
+  }
+]
